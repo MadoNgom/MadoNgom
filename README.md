@@ -1,12 +1,15 @@
+<!--
+  Malado Ngom | Software Engineer
+  Soft feminine aesthetic | Mauve & lavender
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=110&section=header&text=malado%20ngom&fontSize=32&fontColor=8B6684&animation=fadeIn" width="100%"/>
-
-<sub>software engineer · creative mind · lifelong learner</sub>
+<img src="https://github.com/MadoNgom/MadoNgom/assets/97602589/9b534c05-9012-440c-9545-9ba515ce8e2f" width="100%" alt="Malado Ngom GitHub banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=14&duration=3500&pause=1200&color=B58AAE&center=true&vCenter=true&width=420&lines=building+with+curiosity+%E2%99%A1;creating+with+purpose;always+learning%2C+always+growing" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&duration=3000&pause=1000&color=B58AAE&center=true&vCenter=true&width=500&lines=Software+Engineer+%E2%9C%A7;Building+ideas+into+reality+%E2%99%A1;Learning%2C+creating+%26+evolving" alt="Typing animation"/>
 
 </div>
 
@@ -14,30 +17,20 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="65%" valign="top">
 
-### ♡ hello, i'm malado
+### ♡ About Me
 
-Software Engineer passionate about technology, thoughtful solutions and continuous growth.
+Hi, I'm **Malado Ngom**, a Software Engineer passionate about technology and building meaningful software solutions.
 
-I enjoy exploring ideas, solving problems and building software that makes a difference.
-
-Currently interested in software engineering, clean code and discovering new technologies.
-
-<br/>
-
-`✿` curious mind
-
-`✿` creative thinker
-
-`✿` lifelong learner
+I enjoy solving problems, exploring new technologies, and creating reliable, maintainable applications. I'm always curious, always learning, and motivated by turning ideas into reality.
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="190" alt="Cute coding cat"/>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="150" alt="Coding cat"/>
 
-<sub>little cat, big dreams ♡</sub>
+<sub>code & coffee ♡</sub>
 
 </td>
 </tr>
@@ -45,47 +38,30 @@ Currently interested in software engineering, clean code and discovering new tec
 
 ---
 
+### 💻 Tech Stack & Tools
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### ♡ technologies
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts" height="34"/>
+<img src="https://skillicons.dev/icons?i=js,ts" height="36"/>
 
-**Frameworks**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,nodejs" height="34"/>
-
-**Web**
-
-<img src="https://skillicons.dev/icons?i=html,css,sass" height="34"/>
-
-**Tools & Database**
-
-<img src="https://skillicons.dev/icons?i=mongodb,npm,git,github" height="34"/>
+<img src="https://skillicons.dev/icons?i=angular,html,css,sass" height="36"/>
 
 </td>
 <td width="50%" valign="top">
 
-### ♡ a little more
+**Backend**
 
-**What I enjoy**
+<img src="https://skillicons.dev/icons?i=nodejs" height="36"/>
 
-- Creating useful software
-- Solving interesting problems
-- Exploring new technologies
-- Learning from other developers
+**Database & Package Manager**
 
-**My philosophy**
-
-> Keep it simple. Keep learning. Keep creating.
-
-**Currently**
-
-Always growing as a Software Engineer.
+<img src="https://skillicons.dev/icons?i=mongodb,npm" height="36"/>
 
 </td>
 </tr>
@@ -93,42 +69,84 @@ Always growing as a Software Engineer.
 
 ---
 
-<div align="center">
-
-### ♡ github in numbers
-
 <table>
 <tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=MadoNgom&show_icons=true&hide_border=true&bg_color=FFF8FC&title_color=B58AAE&icon_color=D9A6C7&text_color=806B7A&hide=contribs"/>
+<td width="50%" valign="top">
+
+### ✨ What I'm Passionate About
+
+- **Engineering:** Building efficient and maintainable software.
+- **Problem-solving:** Finding elegant solutions to complex challenges.
+- **Learning:** Exploring technologies and improving my skills.
+- **Collaboration:** Sharing ideas and building meaningful projects.
+
 </td>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&layout=compact&hide_border=true&bg_color=FFF8FC&title_color=B58AAE&text_color=806B7A"/>
+<td width="50%" valign="top">
+
+### 🌷 My Mindset
+
+- Writing clean, readable code.
+- Thinking beyond implementation.
+- Staying curious and adaptable.
+- Growing through challenges.
+- Creating with purpose.
+
 </td>
 </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=MadoNgom&hide_border=true&background=FFF8FC&ring=D9A6C7&fire=C98DAF&currStreakLabel=B58AAE&sideLabels=806B7A&dates=B58AAE" width="65%"/>
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=MadoNgom&theme=omni&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" width="100%" alt="GitHub statistics"/>
+</td>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&theme=omni&hide_border=true&layout=compact" width="100%" alt="Most used languages"/>
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+### 🤍 Let's Connect!
+
+I'm always open to interesting projects, collaborations, technical discussions, and opportunities to grow together.
+
+Feel free to reach out!
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<a href="https://www.linkedin.com/in/malado-ngom/"><img src="https://img.shields.io/badge/LinkedIn-B58AAE?style=flat-square&logo=linkedin&logoColor=white"/></a>
+
+<a href="https://instagram.com/_malaado_"><img src="https://img.shields.io/badge/Instagram-CB91B0?style=flat-square&logo=instagram&logoColor=white"/></a>
+
+<a href="https://x.com/MaladoNgom"><img src="https://img.shields.io/badge/X-806B7A?style=flat-square&logo=x&logoColor=white"/></a>
+
+<a href="https://www.facebook.com/mala.ngom/?locale=fr_FR"><img src="https://img.shields.io/badge/Facebook-AF91B9?style=flat-square&logo=facebook&logoColor=white"/></a>
+
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-### let's be friends ♡
-
-<a href="https://www.linkedin.com/in/malado-ngom/"><img src="https://img.shields.io/badge/linkedin-D9B8CF?style=flat-square&logo=linkedin&logoColor=704B70"/></a>
-<a href="https://instagram.com/_malaado_"><img src="https://img.shields.io/badge/instagram-EBD3E0?style=flat-square&logo=instagram&logoColor=8E617A"/></a>
-<a href="https://x.com/MaladoNgom"><img src="https://img.shields.io/badge/twitter-E5D9EB?style=flat-square&logo=x&logoColor=704B70"/></a>
-<a href="https://github.com/MadoNgom"><img src="https://img.shields.io/badge/github-E9DFE8?style=flat-square&logo=github&logoColor=704B70"/></a>
+<sub>୨୧ Made with curiosity, passion & a little bit of magic ♡</sub>
 
 <br/><br/>
 
-<sub>made with ♡, curiosity & a little bit of magic.</sub>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=MadoNgom&style=flat-square&color=D9A6C7&label=visitors"/>
+<img src="https://komarev.com/ghpvc/?username=MadoNgom&style=flat-square&color=B58AAE&label=profile+visitors"/>
 
 </div>
