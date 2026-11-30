@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&duration=3000&pause=1000&color=B58AAE&center=true&vCenter=true&width=550&lines=Software+Engineer+%E2%9C%A7;Building+ideas+into+reality+%E2%99%A1;Learning%2C+creating+%26+evolving" alt="Typing animation"/>
+<img src="https://github.com/MadoNgom/MadoNgom/assets/97602589/9b534c05-9012-440c-9545-9ba515ce8e2f" width="100%" alt="Malado Ngom GitHub banner"/>
 
 </div>
 
