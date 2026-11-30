@@ -1,63 +1,66 @@
 <!--
-  GitHub Profile README
-  Author: Malado Ngom (@MadoNgom)
-  Theme: Midnight Engineer
+  Malado Ngom | GitHub Profile
+  Aesthetic: Soft Coquette · Lavender · Pink · Black Cat
 -->
-
-<!-- ==================== HERO ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090D1B,50:101B35,100:123B65&height=190&section=header&text=MALADO%20NGOM&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BUILDING%20BEYOND%20CODE&descSize=14&descAlignY=67&descColor=7DD3FC&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E8C9E8,50:D9C3EF,100:F5DDEB&height=180&section=header&text=Malado%20Ngom&fontSize=48&fontColor=704B70&fontAlignY=40&desc=software%20engineer%20%E2%9C%A7%20creative%20mind%20%E2%9C%A7%20lifelong%20learner&descSize=13&descColor=815F81&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3500&pause=1000&color=B184B8&center=true&vCenter=true&width=500&lines=Creating+with+passion+%E2%99%A1;Thinking+in+algorithms%2C+dreaming+in+colors;Software+Engineer+%E2%9C%A7;Turning+ideas+into+reality" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer;Problem+Solver+%26+Critical+Thinker;Building+Reliable+Software+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="190" alt="Cute coding cat"/>
 
-<br/><br/>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-MadoNgom-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MadoNgom)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malado-ngom/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_malaado_)
+*「 Somewhere between coffee, code and a little bit of magic ♡ 」*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D9B8E5?style=flat-square&logo=linkedin&logoColor=704B70)](https://www.linkedin.com/in/malado-ngom/)
+[![GitHub](https://img.shields.io/badge/GitHub-E8D6E8?style=flat-square&logo=github&logoColor=704B70)](https://github.com/MadoNgom)
+[![Instagram](https://img.shields.io/badge/Instagram-F5DCEB?style=flat-square&logo=instagram&logoColor=9C6689)](https://instagram.com/_malaado_)
+[![X](https://img.shields.io/badge/X-E8D6E8?style=flat-square&logo=x&logoColor=704B70)](https://x.com/MaladoNgom)
 
 </div>
 
 ---
 
-<!-- ==================== ABOUT ==================== -->
+<div align="center">
 
-## `01` — About Me
+## ♡ A little about me
 
-```typescript
+</div>
+
+Hello! I'm **Malado**, a Software Engineer who loves turning ideas into meaningful digital experiences.
+
+I'm passionate about technology, problem-solving and creating software that makes a difference.
+
+I believe that good engineering is a combination of curiosity, creativity, discipline and continuous learning.
+
+```javascript
 const malado = {
-    role: "Software Engineer",
-    focus: [
-        "Software Development",
-        "Problem Solving",
-        "Building Scalable Solutions"
-    ],
-    mindset: "Learn. Build. Improve. Repeat.",
+    occupation: "Software Engineer",
+    personality: ["Curious", "Creative", "Determined"],
     interests: [
+        "Software Engineering",
+        "Problem Solving",
         "Technology",
-        "Software Architecture",
-        "Clean Code",
         "Continuous Learning"
     ],
-    currently: "Turning ideas into software."
+    philosophy: "Keep learning, keep creating ♡"
 };
 ```
 
-I'm a Software Engineer passionate about building meaningful software and solving real-world problems through technology.
-
-I enjoy understanding how systems work, exploring new engineering approaches, and creating solutions that are reliable, maintainable, and efficient.
-
-For me, software engineering is more than writing code. It's about thinking critically, designing solutions, and continuously improving the way things are built.
-
-<!-- ==================== TECH STACK ==================== -->
-
-## `02` — Technologies & Tools
+---
 
 <div align="center">
+
+## 🎀 My little toolbox
+
+*The technologies behind the magic.*
+
+<br/>
 
 ### Languages
 
@@ -67,7 +70,7 @@ For me, software engineering is more than writing code. It's about thinking crit
 
 <img src="https://skillicons.dev/icons?i=angular,nodejs" />
 
-### Web Technologies
+### Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,sass" />
 
@@ -77,91 +80,76 @@ For me, software engineering is more than writing code. It's about thinking crit
 
 </div>
 
-<!-- ==================== ENGINEERING ==================== -->
+---
 
-## `03` — Engineering Mindset
+<div align="center">
+
+## 🌷 Things I love
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### ⚙️ Engineering
-
-- Clean and maintainable code
-- Problem-solving
-- Software design
-- Reliable solutions
-
+<td align="center" width="33%">
+<br/>
+🌸
+<br/><b>Creating</b>
+<br/><sub>Building meaningful software and bringing ideas to life.</sub>
+<br/><br/>
 </td>
-<td width="50%" valign="top">
-
-### 🧠 Growth
-
-- Continuous learning
-- Exploring new technologies
-- Technical curiosity
-- Knowledge sharing
-
+<td align="center" width="33%">
+<br/>
+🦋
+<br/><b>Learning</b>
+<br/><sub>Discovering new technologies and improving every day.</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+🌙
+<br/><b>Exploring</b>
+<br/><sub>Solving problems and discovering new possibilities.</sub>
+<br/><br/>
 </td>
 </tr>
 </table>
 
-<!-- ==================== GITHUB STATS ==================== -->
+</div>
 
-## `04` — GitHub Analytics
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MadoNgom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
+## 🐈‍⬛ My GitHub universe
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+*Little steps, meaningful progress.*
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MadoNgom&show_icons=true&hide_border=true&bg_color=FFF7FC&title_color=B184B8&icon_color=D9A6D2&text_color=765D76&ring_color=D9A6D2" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&layout=compact&hide_border=true&bg_color=FFF7FC&title_color=B184B8&text_color=765D76" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MadoNgom&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+<img width="75%" src="https://streak-stats.demolab.com?user=MadoNgom&hide_border=true&background=FFF7FC&ring=D9A6D2&fire=E6A6C9&currStreakLabel=B184B8&sideLabels=765D76&dates=B89BB8&currStreakNum=765D76&sideNums=765D76" />
 
 </div>
 
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## `05` — Contribution Activity
+---
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MadoNgom&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+## 💌 Let's connect!
 
-</div>
+Have an interesting idea, a project to build or simply want to talk about technology?
 
-<!-- ==================== CONNECT ==================== -->
+My inbox is always open!
 
-## `06` — Let's Connect
-
-I'm always interested in connecting with fellow engineers, exchanging ideas, discussing technology, and collaborating on meaningful projects.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Malado%20Ngom-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/malado-ngom/)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/mala.ngom/?locale=fr_FR)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/_malaado_)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/MaladoNgom)
+[![LinkedIn](https://img.shields.io/badge/Let's_talk_on_LinkedIn-D9B8E5?style=for-the-badge&logo=linkedin&logoColor=704B70)](https://www.linkedin.com/in/malado-ngom/)
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B65,50:101B35,100:090D1B&height=120&section=footer" />
+*Made with ♡, curiosity and a little cat energy.*
 
-**BUILDING THE FUTURE, ONE LINE OF CODE AT A TIME.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5DDEB,50:D9C3EF,100:E8C9E8&height=110&section=footer"/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=MadoNgom&style=for-the-badge&color=123B65&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=MadoNgom&color=D9A6D2&style=flat-square&label=visitors)
 
 </div>
-
-<!--
-External widgets:
-- Capsule Render
-- Readme Typing SVG
-- Skill Icons
-- GitHub Readme Stats
-- GitHub Streak Stats
-- GitHub Activity Graph
-- Komarev Profile Views
--->
