@@ -1,15 +1,16 @@
+ 
 <!--
   Malado Ngom | Software Engineer
-  Soft feminine aesthetic | Mauve & lavender
+  Soft feminine aesthetic | Mauve & Lavender
 -->
 
 <div align="center">
 
-<img src="https://github.com/MadoNgom/MadoNgom/assets/97602589/9b534c05-9012-440c-9545-9ba515ce8e2f" width="100%" alt="Malado Ngom GitHub banner"/>
+<img src="./assets/malado-banner.png" width="100%" alt="Malado Ngom - Software Engineer"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&duration=3000&pause=1000&color=B58AAE&center=true&vCenter=true&width=500&lines=Software+Engineer+%E2%9C%A7;Building+ideas+into+reality+%E2%99%A1;Learning%2C+creating+%26+evolving" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&duration=3000&pause=1000&color=B58AAE&center=true&vCenter=true&width=550&lines=Software+Engineer+%E2%9C%A7;Building+ideas+into+reality+%E2%99%A1;Learning%2C+creating+%26+evolving" alt="Typing animation"/>
 
 </div>
 
@@ -17,7 +18,7 @@
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="65%" valign="middle">
 
 ### ♡ About Me
 
@@ -37,47 +38,89 @@ I enjoy solving problems, exploring new technologies, and creating reliable, mai
 </table>
 
 ---
+
 ### 💻 Tech Stack & Tools
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="middle">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,ts" height="36" alt="Java, JavaScript, TypeScript"/>
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=java,js,ts" height="38" alt="Java, JavaScript, TypeScript"/>
+
+</td>
+</tr>
+<tr>
+<td valign="middle">
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,html,css,sass" height="36" alt="Angular, HTML, CSS, Sass"/>
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=angular,html,css,sass" height="38" alt="Angular, HTML, CSS, Sass"/>
+
+</td>
+</tr>
+<tr>
+<td valign="middle">
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs" height="36" alt="Spring Boot, Node.js"/>
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs" height="38" alt="Spring Boot, Node.js"/>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="middle">
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb" height="36" alt="PostgreSQL, MongoDB"/>
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" height="38" alt="PostgreSQL, MongoDB"/>
+
+</td>
+</tr>
+<tr>
+<td valign="middle">
 
 **Authentication & Security**
 
-<img src="https://skillicons.dev/icons?i=keycloak" height="36" alt="Keycloak"/>
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=keycloak" height="38" alt="Keycloak"/>
+
+</td>
+</tr>
+<tr>
+<td valign="middle">
 
 **Tools & Package Managers**
 
-<img src="https://skillicons.dev/icons?i=git,github,npm" height="36" alt="Git, GitHub, npm"/>
+</td>
+<td valign="middle">
 
-**Query Language**
-
-<img src="https://skillicons.dev/icons?i=postgres" height="36" alt="SQL"/>
+<img src="https://skillicons.dev/icons?i=git,github,npm" height="38" alt="Git, GitHub, npm"/>
 
 </td>
 </tr>
 </table>
 
+---
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 ### ✨ What I'm Passionate About
 
@@ -107,13 +150,17 @@ I enjoy solving problems, exploring new technologies, and creating reliable, mai
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%">
+<td width="50%" align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=MadoNgom&theme=omni&hide_border=true&show_icons=true&include_all_commits=false&count_private=false" width="100%" alt="GitHub statistics"/>
+
 </td>
-<td width="50%">
+<td width="50%" align="center">
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&theme=omni&hide_border=true&layout=compact" width="100%" alt="Most used languages"/>
+
 </td>
 </tr>
 </table>
@@ -122,7 +169,7 @@ I enjoy solving problems, exploring new technologies, and creating reliable, mai
 
 ---
 
-<table>
+<table width="100%">
 <tr>
 <td width="60%" valign="middle">
 
@@ -153,6 +200,6 @@ Feel free to reach out!
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MadoNgom&style=flat-square&color=B58AAE&label=profile+visitors"/>
+<img src="https://komarev.com/ghpvc/?username=MadoNgom&style=flat-square&color=B58AAE&label=profile+visitors" alt="Profile visitors"/>
 
 </div>
