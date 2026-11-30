@@ -37,7 +37,6 @@ I enjoy solving problems, exploring new technologies, and creating reliable, mai
 </table>
 
 ---
-
 ### 💻 Tech Stack & Tools
 
 <table>
@@ -46,32 +45,39 @@ I enjoy solving problems, exploring new technologies, and creating reliable, mai
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts" height="36"/>
+<img src="https://skillicons.dev/icons?i=java,js,ts" height="36" alt="Java, JavaScript, TypeScript"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,html,css,sass" height="36"/>
+<img src="https://skillicons.dev/icons?i=angular,html,css,sass" height="36" alt="Angular, HTML, CSS, Sass"/>
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs" height="36" alt="Spring Boot, Node.js"/>
 
 </td>
 <td width="50%" valign="top">
 
-**Backend**
+**Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs" height="36"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" height="36" alt="PostgreSQL, MongoDB"/>
 
-**Database & Package Manager**
+**Authentication & Security**
 
-<img src="https://skillicons.dev/icons?i=mongodb,npm" height="36"/>
+<img src="https://skillicons.dev/icons?i=keycloak" height="36" alt="Keycloak"/>
+
+**Tools & Package Managers**
+
+<img src="https://skillicons.dev/icons?i=git,github,npm" height="36" alt="Git, GitHub, npm"/>
+
+**Query Language**
+
+<img src="https://skillicons.dev/icons?i=postgres" height="36" alt="SQL"/>
 
 </td>
 </tr>
 </table>
 
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### ✨ What I'm Passionate About
 
