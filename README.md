@@ -1,79 +1,167 @@
-![GitHub Header](https://github.com/MadoNgom/MadoNgom/assets/97602589/9b534c05-9012-440c-9545-9ba515ce8e2f)
+<!--
+  GitHub Profile README
+  Author: Malado Ngom (@MadoNgom)
+  Theme: Midnight Engineer
+-->
 
-# 👋 Hi, I'm Malado Ngom
-
-### 💻 Software Engineer | Building Solutions Through Technology
-
-I'm a **Software Engineer** passionate about designing, developing, and maintaining software solutions that solve real-world problems.
-
-I enjoy exploring new technologies, writing clean and maintainable code, solving complex problems, and continuously improving my engineering skills.
-
-## 🛠️ Tech Stack & Tools
-
-**Languages & Frameworks**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-**Web Technologies**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-**Databases & Package Management**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-
-## 🚀 About Me
-
-- 💡 Passionate about software engineering and problem-solving.
-- 🏗️ Interested in designing scalable, reliable, and maintainable software.
-- 🧠 Constantly learning and exploring new technologies.
-- 🤝 Enjoy collaborating with developers and contributing to meaningful projects.
-- 🎯 Focused on writing clean code and building impactful solutions.
-
-## 💬 What Drives Me
-
-- **Engineering:** Designing and building efficient software solutions.
-- **Problem-Solving:** Turning complex challenges into practical solutions.
-- **Continuous Learning:** Staying curious and growing as an engineer.
-- **Collaboration:** Sharing knowledge and building great things with others.
-
-## 🤝 Let's Connect!
-
-I'm always open to interesting projects, technical discussions, collaborations, and new opportunities.
-
-Feel free to connect with me!
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mala.ngom/?locale=fr_FR)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_malaado_)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malado-ngom/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MaladoNgom)
-
-## 📊 GitHub Stats
+<!-- ==================== HERO ==================== -->
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MadoNgom&theme=onedark&hide_border=true&show_icons=true" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090D1B,50:101B35,100:123B65&height=190&section=header&text=MALADO%20NGOM&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20BUILDING%20BEYOND%20CODE&descSize=14&descAlignY=67&descColor=7DD3FC&animation=fadeIn" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&theme=onedark&hide_border=true&layout=compact" />
+<br/>
 
-<img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=MadoNgom&theme=onedark&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer;Problem+Solver+%26+Critical+Thinker;Building+Reliable+Software+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-MadoNgom-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MadoNgom)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malado-ngom/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_malaado_)
 
 </div>
 
 ---
 
+<!-- ==================== ABOUT ==================== -->
+
+## `01` — About Me
+
+```typescript
+const malado = {
+    role: "Software Engineer",
+    focus: [
+        "Software Development",
+        "Problem Solving",
+        "Building Scalable Solutions"
+    ],
+    mindset: "Learn. Build. Improve. Repeat.",
+    interests: [
+        "Technology",
+        "Software Architecture",
+        "Clean Code",
+        "Continuous Learning"
+    ],
+    currently: "Turning ideas into software."
+};
+```
+
+I'm a Software Engineer passionate about building meaningful software and solving real-world problems through technology.
+
+I enjoy understanding how systems work, exploring new engineering approaches, and creating solutions that are reliable, maintainable, and efficient.
+
+For me, software engineering is more than writing code. It's about thinking critically, designing solutions, and continuously improving the way things are built.
+
+<!-- ==================== TECH STACK ==================== -->
+
+## `02` — Technologies & Tools
+
 <div align="center">
 
-### ✨ Building, Learning, and Evolving.
+### Languages
 
-*Thanks for visiting my profile!*
+<img src="https://skillicons.dev/icons?i=js,ts" />
 
-![Profile Views](https://visitcount.itsvg.in/api?id=MadoNgom&label=Profile%20Views&color=5&icon=6&pretty=false)
+### Frameworks & Runtime
+
+<img src="https://skillicons.dev/icons?i=angular,nodejs" />
+
+### Web Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,sass" />
+
+### Database & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,npm,git,github,vscode" />
 
 </div>
+
+<!-- ==================== ENGINEERING ==================== -->
+
+## `03` — Engineering Mindset
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Engineering
+
+- Clean and maintainable code
+- Problem-solving
+- Software design
+- Reliable solutions
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Growth
+
+- Continuous learning
+- Exploring new technologies
+- Technical curiosity
+- Knowledge sharing
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## `04` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MadoNgom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MadoNgom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=MadoNgom&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+</div>
+
+<!-- ==================== CONTRIBUTIONS ==================== -->
+
+## `05` — Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MadoNgom&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+<!-- ==================== CONNECT ==================== -->
+
+## `06` — Let's Connect
+
+I'm always interested in connecting with fellow engineers, exchanging ideas, discussing technology, and collaborating on meaningful projects.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Malado%20Ngom-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/malado-ngom/)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/mala.ngom/?locale=fr_FR)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/_malaado_)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/MaladoNgom)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B65,50:101B35,100:090D1B&height=120&section=footer" />
+
+**BUILDING THE FUTURE, ONE LINE OF CODE AT A TIME.**
+
+![Profile Views](https://komarev.com/ghpvc/?username=MadoNgom&style=for-the-badge&color=123B65&label=PROFILE+VIEWS)
+
+</div>
+
+<!--
+External widgets:
+- Capsule Render
+- Readme Typing SVG
+- Skill Icons
+- GitHub Readme Stats
+- GitHub Streak Stats
+- GitHub Activity Graph
+- Komarev Profile Views
+-->
